@@ -1,0 +1,541 @@
+{
+  "structures": [
+    {
+      "id": "str_lote_01",
+      "template": "Qual é a técnica mais forte de [[TERMO: NOME, CAT: ANIMES, NARUTO, MASC]]?",
+      "tags": ["animes", "naruto", "pergunta"]
+    },
+    {
+      "id": "str_lote_02",
+      "template": "Quem venceria uma luta entre [[TERMO: NOME, CAT: ANIMES, MASC]] e [[TERMO: NOME, CAT: ANIMES, MASC]]?",
+      "tags": ["animes", "comparacao"]
+    },
+    {
+      "id": "str_lote_03",
+      "template": "Como funciona [[TERMO: HABILIDADE, CAT: ANIMES]] na história original?",
+      "tags": ["animes", "curiosidade"]
+    },
+    {
+      "id": "str_lote_04",
+      "template": "Por que [[TERMO: NOME, CAT: ANIMES, DRAGON_BALL, MASC]] ficou tão poderoso ao longo da série?",
+      "tags": ["animes", "dragon_ball", "pergunta"]
+    },
+    {
+      "id": "str_lote_05",
+      "template": "Melhores momentos de [[TERMO: NOME, CAT: ANIMES, ONE_PIECE, MASC]] no anime",
+      "tags": ["animes", "one_piece", "curiosidade"]
+    },
+    {
+      "id": "str_lote_06",
+      "template": "Curiosidades sobre [[TERMO: NOME, CAT: ANIMES, FEM]] que poucos fãs conhecem",
+      "tags": ["animes", "curiosidade"]
+    },
+    {
+      "id": "str_lote_07",
+      "template": "O que aconteceria se [[TERMO: NOME, CAT: ANIMES, MASC]] treinasse em [[TERMO: LUGAR, CAT: ANIMES]]?",
+      "tags": ["animes", "hipotese"]
+    },
+    {
+      "id": "str_lote_08",
+      "template": "Qual personagem de anime conseguiria dominar [[TERMO: HABILIDADE, CAT: ANIMES]] mais rápido?",
+      "tags": ["animes", "pergunta"]
+    },
+    {
+      "id": "str_lote_09",
+      "template": "Quem venceria um duelo entre [[TERMO: NOME, CAT: ANIMES, MASC]] e [[TERMO: NOME, CAT: JOGOS, LOL, MASC]]?",
+      "tags": ["animes", "jogos", "comparacao"]
+    },
+    {
+      "id": "str_lote_10",
+      "template": "Qual é a história completa de [[TERMO: LUGAR, CAT: ANIMES]]?",
+      "tags": ["animes", "curiosidade"]
+    },
+    {
+      "id": "str_lote_11",
+      "template": "Melhores dicas para jogar com [[TERMO: NOME, CAT: JOGOS, LOL, MASC]] na temporada atual",
+      "tags": ["jogos", "lol", "guia"]
+    },
+    {
+      "id": "str_lote_12",
+      "template": "Como counterar [[TERMO: NOME, CAT: JOGOS, LOL, MASC]] nas partidas ranqueadas?",
+      "tags": ["jogos", "lol", "pergunta"]
+    },
+    {
+      "id": "str_lote_13",
+      "template": "Guia atualizado de habilidades para [[TERMO: NOME, CAT: JOGOS, VALORANT]]",
+      "tags": ["jogos", "valorant", "guia"]
+    },
+    {
+      "id": "str_lote_14",
+      "template": "Qual agente combina melhor com [[TERMO: NOME, CAT: JOGOS, VALORANT]] no competitivo?",
+      "tags": ["jogos", "valorant", "pergunta"]
+    },
+    {
+      "id": "str_lote_15",
+      "template": "Como conseguir [[TERMO: ITEM, CAT: JOGOS, MINECRAFT]] mais rápido no modo sobrevivência?",
+      "tags": ["jogos", "minecraft", "guia"]
+    },
+    {
+      "id": "str_lote_16",
+      "template": "Dicas para sobreviver em [[TERMO: LUGAR, CAT: JOGOS, MINECRAFT]] usando [[TERMO: ITEM, CAT: JOGOS, MINECRAFT]]",
+      "tags": ["jogos", "minecraft", "guia"]
+    },
+    {
+      "id": "str_lote_17",
+      "template": "O que levar antes de explorar [[TERMO: LUGAR, CAT: JOGOS, MINECRAFT]] pela primeira vez?",
+      "tags": ["jogos", "minecraft", "pergunta"]
+    },
+    {
+      "id": "str_lote_18",
+      "template": "Comparação de estilo de jogo entre [[TERMO: NOME, CAT: JOGOS, LOL, MASC]] e [[TERMO: NOME, CAT: JOGOS, VALORANT]]",
+      "tags": ["jogos", "comparacao"]
+    },
+    {
+      "id": "str_lote_19",
+      "template": "Como funciona [[TERMO: CONCEITO, CAT: TECNOLOGIA]] explicado de forma simples",
+      "tags": ["tecnologia", "curiosidade"]
+    },
+    {
+      "id": "str_lote_20",
+      "template": "Qual é o impacto de [[TERMO: CONCEITO, CAT: TECNOLOGIA]] no mercado de trabalho?",
+      "tags": ["tecnologia", "pergunta"]
+    },
+    {
+      "id": "str_lote_21",
+      "template": "Por que vale a pena aprender [[TERMO: FERRAMENTA, CAT: TECNOLOGIA]] hoje em dia?",
+      "tags": ["tecnologia", "pergunta"]
+    },
+    {
+      "id": "str_lote_22",
+      "template": "Como usar [[TERMO: FERRAMENTA, CAT: TECNOLOGIA]] em projetos de [[TERMO: CONCEITO, CAT: TECNOLOGIA]]?",
+      "tags": ["tecnologia", "guia"]
+    },
+    {
+      "id": "str_lote_23",
+      "template": "O que avaliar antes de comprar um [[TERMO: DISPOSITIVO, CAT: TECNOLOGIA]]?",
+      "tags": ["tecnologia", "pergunta"]
+    },
+    {
+      "id": "str_lote_24",
+      "template": "Melhores opções de [[TERMO: DISPOSITIVO, CAT: TECNOLOGIA]] com bom custo-benefício",
+      "tags": ["tecnologia", "guia"]
+    },
+    {
+      "id": "str_lote_25",
+      "template": "Como [[TERMO: CONCEITO, CAT: TECNOLOGIA]] está mudando o uso de [[TERMO: DISPOSITIVO, CAT: TECNOLOGIA]]?",
+      "tags": ["tecnologia", "curiosidade"]
+    }
+  ],
+  "terms": [
+    {
+      "value": "Naruto Uzumaki",
+      "type": "NOME",
+      "categories": ["ANIMES", "NARUTO", "MASC"]
+    },
+    {
+      "value": "Sasuke Uchiha",
+      "type": "NOME",
+      "categories": ["ANIMES", "NARUTO", "MASC"]
+    },
+    {
+      "value": "Kakashi Hatake",
+      "type": "NOME",
+      "categories": ["ANIMES", "NARUTO", "MASC"]
+    },
+    {
+      "value": "Itachi Uchiha",
+      "type": "NOME",
+      "categories": ["ANIMES", "NARUTO", "MASC"]
+    },
+    {
+      "value": "Madara Uchiha",
+      "type": "NOME",
+      "categories": ["ANIMES", "NARUTO", "MASC"]
+    },
+    {
+      "value": "Jiraiya",
+      "type": "NOME",
+      "categories": ["ANIMES", "NARUTO", "MASC"]
+    },
+    {
+      "value": "Goku",
+      "type": "NOME",
+      "categories": ["ANIMES", "DRAGON_BALL", "MASC"]
+    },
+    {
+      "value": "Vegeta",
+      "type": "NOME",
+      "categories": ["ANIMES", "DRAGON_BALL", "MASC"]
+    },
+    {
+      "value": "Gohan",
+      "type": "NOME",
+      "categories": ["ANIMES", "DRAGON_BALL", "MASC"]
+    },
+    {
+      "value": "Piccolo",
+      "type": "NOME",
+      "categories": ["ANIMES", "DRAGON_BALL", "MASC"]
+    },
+    {
+      "value": "Freeza",
+      "type": "NOME",
+      "categories": ["ANIMES", "DRAGON_BALL", "MASC"]
+    },
+    {
+      "value": "Trunks",
+      "type": "NOME",
+      "categories": ["ANIMES", "DRAGON_BALL", "MASC"]
+    },
+    {
+      "value": "Monkey D. Luffy",
+      "type": "NOME",
+      "categories": ["ANIMES", "ONE_PIECE", "MASC"]
+    },
+    {
+      "value": "Roronoa Zoro",
+      "type": "NOME",
+      "categories": ["ANIMES", "ONE_PIECE", "MASC"]
+    },
+    {
+      "value": "Sanji",
+      "type": "NOME",
+      "categories": ["ANIMES", "ONE_PIECE", "MASC"]
+    },
+    {
+      "value": "Trafalgar Law",
+      "type": "NOME",
+      "categories": ["ANIMES", "ONE_PIECE", "MASC"]
+    },
+    {
+      "value": "Portgas D. Ace",
+      "type": "NOME",
+      "categories": ["ANIMES", "ONE_PIECE", "MASC"]
+    },
+    {
+      "value": "Shanks",
+      "type": "NOME",
+      "categories": ["ANIMES", "ONE_PIECE", "MASC"]
+    },
+    {
+      "value": "Sakura Haruno",
+      "type": "NOME",
+      "categories": ["ANIMES", "NARUTO", "FEM"]
+    },
+    {
+      "value": "Hinata Hyuga",
+      "type": "NOME",
+      "categories": ["ANIMES", "NARUTO", "FEM"]
+    },
+    {
+      "value": "Tsunade",
+      "type": "NOME",
+      "categories": ["ANIMES", "NARUTO", "FEM"]
+    },
+    {
+      "value": "Bulma",
+      "type": "NOME",
+      "categories": ["ANIMES", "DRAGON_BALL", "FEM"]
+    },
+    {
+      "value": "Nami",
+      "type": "NOME",
+      "categories": ["ANIMES", "ONE_PIECE", "FEM"]
+    },
+    {
+      "value": "Nico Robin",
+      "type": "NOME",
+      "categories": ["ANIMES", "ONE_PIECE", "FEM"]
+    },
+    {
+      "value": "Rasengan",
+      "type": "HABILIDADE",
+      "categories": ["ANIMES", "NARUTO"]
+    },
+    {
+      "value": "Chidori",
+      "type": "HABILIDADE",
+      "categories": ["ANIMES", "NARUTO"]
+    },
+    {
+      "value": "Sharingan",
+      "type": "HABILIDADE",
+      "categories": ["ANIMES", "NARUTO"]
+    },
+    {
+      "value": "Kamehameha",
+      "type": "HABILIDADE",
+      "categories": ["ANIMES", "DRAGON_BALL"]
+    },
+    {
+      "value": "Instinto Superior",
+      "type": "HABILIDADE",
+      "categories": ["ANIMES", "DRAGON_BALL"]
+    },
+    {
+      "value": "Genki Dama",
+      "type": "HABILIDADE",
+      "categories": ["ANIMES", "DRAGON_BALL"]
+    },
+    {
+      "value": "Gear 5",
+      "type": "HABILIDADE",
+      "categories": ["ANIMES", "ONE_PIECE"]
+    },
+    {
+      "value": "Haki do Rei",
+      "type": "HABILIDADE",
+      "categories": ["ANIMES", "ONE_PIECE"]
+    },
+    {
+      "value": "Vila da Folha",
+      "type": "LUGAR",
+      "categories": ["ANIMES", "NARUTO"]
+    },
+    {
+      "value": "Vale do Fim",
+      "type": "LUGAR",
+      "categories": ["ANIMES", "NARUTO"]
+    },
+    {
+      "value": "Planeta Namekusei",
+      "type": "LUGAR",
+      "categories": ["ANIMES", "DRAGON_BALL"]
+    },
+    {
+      "value": "Sala do Tempo",
+      "type": "LUGAR",
+      "categories": ["ANIMES", "DRAGON_BALL"]
+    },
+    {
+      "value": "Grand Line",
+      "type": "LUGAR",
+      "categories": ["ANIMES", "ONE_PIECE"]
+    },
+    {
+      "value": "País de Wano",
+      "type": "LUGAR",
+      "categories": ["ANIMES", "ONE_PIECE"]
+    },
+    {
+      "value": "Yasuo",
+      "type": "NOME",
+      "categories": ["JOGOS", "LOL", "MASC"]
+    },
+    {
+      "value": "Zed",
+      "type": "NOME",
+      "categories": ["JOGOS", "LOL", "MASC"]
+    },
+    {
+      "value": "Lee Sin",
+      "type": "NOME",
+      "categories": ["JOGOS", "LOL", "MASC"]
+    },
+    {
+      "value": "Darius",
+      "type": "NOME",
+      "categories": ["JOGOS", "LOL", "MASC"]
+    },
+    {
+      "value": "Ezreal",
+      "type": "NOME",
+      "categories": ["JOGOS", "LOL", "MASC"]
+    },
+    {
+      "value": "Thresh",
+      "type": "NOME",
+      "categories": ["JOGOS", "LOL", "MASC"]
+    },
+    {
+      "value": "Jett",
+      "type": "NOME",
+      "categories": ["JOGOS", "VALORANT", "FEM"]
+    },
+    {
+      "value": "Reyna",
+      "type": "NOME",
+      "categories": ["JOGOS", "VALORANT", "FEM"]
+    },
+    {
+      "value": "Sage",
+      "type": "NOME",
+      "categories": ["JOGOS", "VALORANT", "FEM"]
+    },
+    {
+      "value": "Omen",
+      "type": "NOME",
+      "categories": ["JOGOS", "VALORANT", "MASC"]
+    },
+    {
+      "value": "Phoenix",
+      "type": "NOME",
+      "categories": ["JOGOS", "VALORANT", "MASC"]
+    },
+    {
+      "value": "Sova",
+      "type": "NOME",
+      "categories": ["JOGOS", "VALORANT", "MASC"]
+    },
+    {
+      "value": "Picareta de Diamante",
+      "type": "ITEM",
+      "categories": ["JOGOS", "MINECRAFT"]
+    },
+    {
+      "value": "Espada de Netherite",
+      "type": "ITEM",
+      "categories": ["JOGOS", "MINECRAFT"]
+    },
+    {
+      "value": "Mesa de Encantamento",
+      "type": "ITEM",
+      "categories": ["JOGOS", "MINECRAFT"]
+    },
+    {
+      "value": "Elytra",
+      "type": "ITEM",
+      "categories": ["JOGOS", "MINECRAFT"]
+    },
+    {
+      "value": "Totem da Imortalidade",
+      "type": "ITEM",
+      "categories": ["JOGOS", "MINECRAFT"]
+    },
+    {
+      "value": "Bloco de Redstone",
+      "type": "ITEM",
+      "categories": ["JOGOS", "MINECRAFT"]
+    },
+    {
+      "value": "Nether",
+      "type": "LUGAR",
+      "categories": ["JOGOS", "MINECRAFT"]
+    },
+    {
+      "value": "The End",
+      "type": "LUGAR",
+      "categories": ["JOGOS", "MINECRAFT"]
+    },
+    {
+      "value": "Mansão da Floresta",
+      "type": "LUGAR",
+      "categories": ["JOGOS", "MINECRAFT"]
+    },
+    {
+      "value": "Cidade Ancestral",
+      "type": "LUGAR",
+      "categories": ["JOGOS", "MINECRAFT"]
+    },
+    {
+      "value": "Templo do Deserto",
+      "type": "LUGAR",
+      "categories": ["JOGOS", "MINECRAFT"]
+    },
+    {
+      "value": "Fortaleza do Nether",
+      "type": "LUGAR",
+      "categories": ["JOGOS", "MINECRAFT"]
+    },
+    {
+      "value": "Inteligência Artificial",
+      "type": "CONCEITO",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Computação em Nuvem",
+      "type": "CONCEITO",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Criptografia de Ponta a Ponta",
+      "type": "CONCEITO",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Aprendizado de Máquina",
+      "type": "CONCEITO",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Internet das Coisas",
+      "type": "CONCEITO",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Realidade Aumentada",
+      "type": "CONCEITO",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Segurança Cibernética",
+      "type": "CONCEITO",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Computação Quântica",
+      "type": "CONCEITO",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Python",
+      "type": "FERRAMENTA",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "JavaScript",
+      "type": "FERRAMENTA",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "GitHub",
+      "type": "FERRAMENTA",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Docker",
+      "type": "FERRAMENTA",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Linux",
+      "type": "FERRAMENTA",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Visual Studio Code",
+      "type": "FERRAMENTA",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Smartphone dobrável",
+      "type": "DISPOSITIVO",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Notebook gamer",
+      "type": "DISPOSITIVO",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Smartwatch",
+      "type": "DISPOSITIVO",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Fone Bluetooth com cancelamento de ruído",
+      "type": "DISPOSITIVO",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "Roteador Wi-Fi 7",
+      "type": "DISPOSITIVO",
+      "categories": ["TECNOLOGIA"]
+    },
+    {
+      "value": "SSD NVMe",
+      "type": "DISPOSITIVO",
+      "categories": ["TECNOLOGIA"]
+    }
+  ]
+}
